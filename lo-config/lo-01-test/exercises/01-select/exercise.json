@@ -5,7 +5,7 @@
     "layoutMode": "rows",
     "items": [
       {
-        "text": "Yo [*soy|eres|es] de Madrid."
+        "text": "Yo [soy|eres|es] de Madrid."
       },
       {
         "text": "Tú [soy|*eres|es] muy amable."
